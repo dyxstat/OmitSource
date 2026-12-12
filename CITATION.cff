@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the version of OmitSource used in your analysis."
+title: "OmitSource"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Rao
+    given-names: Hanshu
+    affiliation: "Department of Electrical Engineering, The University of Texas at San Antonio"
+  - family-names: Du
+    given-names: Yuxuan
+    email: yuxuan.du@utsa.edu
+    affiliation: "Department of Electrical Engineering, The University of Texas at San Antonio"
+license: MIT
+keywords:
+  - microbial source tracking
+  - microbial communities
+  - mixture estimation

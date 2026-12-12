@@ -1,0 +1,7 @@
+specimen_id	source	Family_A	Family_B	Family_C	Shared	Unresolved_1
+A1	A	780	110	10	100	0
+A2	A	810	80	20	90	0
+B1	B	90	760	30	120	0
+B2	B	100	790	10	100	0
+C1	C	40	70	790	100	0
+C2	C	30	50	830	90	0

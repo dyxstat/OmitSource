@@ -1,0 +1,49 @@
+{
+  "seed": 202612031,
+  "contributing_habitats": [
+    "Plant surface",
+    "Plant corpus",
+    "Soil (non-saline)",
+    "Animal secretion",
+    "Animal proximal gut",
+    "Surface (non-saline)",
+    "Water (saline)",
+    "Animal surface",
+    "Plant rhizosphere",
+    "Sediment (non-saline)",
+    "Animal distal gut"
+  ],
+  "unused_habitats": [
+    "Water (non-saline)",
+    "Animal corpus",
+    "Sediment (saline)",
+    "Surface (saline)",
+    "Aerosol (non-saline)"
+  ],
+  "development_omissions": [
+    "Animal distal gut",
+    "Sediment (non-saline)",
+    "Animal proximal gut"
+  ],
+  "test_omissions": [
+    "Water (saline)",
+    "Animal surface",
+    "Surface (non-saline)",
+    "Plant rhizosphere",
+    "Animal distal gut",
+    "Animal secretion",
+    "Animal proximal gut"
+  ],
+  "n_specimens": 1544,
+  "protocol_sha256": "35ab69462d33b73d37cd2b999623f7c5abc52c61421c44cee2c4dbd900f7ef85",
+  "input_sha256": {
+    "0": "4903a748bc919d1f0c1b7fa74aee744eebed20d5b9a9037b2b35cfeec7957034",
+    "1": "4d176bcc156a9a31ffa6dfef4e0e0f4323093002de1d5be63d2c3d0c7f66ac59",
+    "2": "868377cba2429ce69c81e2c4afcac898aea30bcc0bee414e133d69b9f72c13d6",
+    "3": "9fca3e8e43b419a6ef4512609e7afeeac4777b9f765ca17de71b9c1c0a3073f7",
+    "4": "b061b5d1d4351dcb55472ed9acae10fd1f3eb6c0990aac4180e3e360fe47f345",
+    "5": "a0c864589020d8628a6ced1dfb4dfff03062e371041940dc9d75e91f49d5fe6b",
+    "6": "f9647991f49b5332dcd72d1ee04b84f8e288d9e8cd5ad86ab84b85e42a8a79e0",
+    "7": "62b37f54525df0c5d96a6ab414e770c8fcbde6ca17b3eddf08237eb386216a64"
+  }
+}

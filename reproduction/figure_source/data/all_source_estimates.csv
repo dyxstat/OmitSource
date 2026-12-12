@@ -1,0 +1,211 @@
+id,method,source,fraction,origin,sample,dataset
+MSO9,FEAST,Gut,0.004995371287803,Refit,Counter 3,indoor
+MSO9,FEAST,Oral,0.0858353987765923,Refit,Counter 3,indoor
+MSO9,FEAST,Skin,0.495295279975117,Refit,Counter 3,indoor
+MSO9,FEAST,Soil,0.0327844777767095,Refit,Counter 3,indoor
+MSO9,FEAST,Unknown,0.381089472183778,Refit,Counter 3,indoor
+MSO9,SourceTracker,Gut,0.002531629963833,Refit,Counter 3,indoor
+MSO9,SourceTracker,Oral,0.0685352691139233,Refit,Counter 3,indoor
+MSO9,SourceTracker,Skin,0.510126585081376,Refit,Counter 3,indoor
+MSO9,SourceTracker,Soil,0.008137439981916,Refit,Counter 3,indoor
+MSO9,SourceTracker,Unknown,0.410669075858952,Refit,Counter 3,indoor
+MPK2,FEAST,Gut,5.27535951140227e-06,Refit,Keyboard 2,indoor
+MPK2,FEAST,Oral,0.0168063539964738,Refit,Keyboard 2,indoor
+MPK2,FEAST,Skin,0.550108811098337,Refit,Keyboard 2,indoor
+MPK2,FEAST,Soil,0.0218908953409297,Refit,Keyboard 2,indoor
+MPK2,FEAST,Unknown,0.411188664204749,Refit,Keyboard 2,indoor
+MPK2,SourceTracker,Gut,0.0005,Refit,Keyboard 2,indoor
+MPK2,SourceTracker,Oral,0.007,Refit,Keyboard 2,indoor
+MPK2,SourceTracker,Skin,0.7076,Refit,Keyboard 2,indoor
+MPK2,SourceTracker,Soil,0.0077,Refit,Keyboard 2,indoor
+MPK2,SourceTracker,Unknown,0.2772,Refit,Keyboard 2,indoor
+UBD22,FEAST,Gut,0.0102862487378039,Refit,Counter 2,indoor
+UBD22,FEAST,Oral,0.0050669877151792,Refit,Counter 2,indoor
+UBD22,FEAST,Skin,0.510184383829799,Refit,Counter 2,indoor
+UBD22,FEAST,Soil,0.009782691352168,Refit,Counter 2,indoor
+UBD22,FEAST,Unknown,0.46467968836505,Refit,Counter 2,indoor
+UBD22,SourceTracker,Gut,0.0019,Refit,Counter 2,indoor
+UBD22,SourceTracker,Oral,0.0007,Refit,Counter 2,indoor
+UBD22,SourceTracker,Skin,0.8736,Refit,Counter 2,indoor
+UBD22,SourceTracker,Soil,0.0013,Refit,Counter 2,indoor
+UBD22,SourceTracker,Unknown,0.1225,Refit,Counter 2,indoor
+TUFC19,FEAST,Gut,0.0,Refit,Chair AZ 2,indoor
+TUFC19,FEAST,Oral,0.0,Refit,Chair AZ 2,indoor
+TUFC19,FEAST,Skin,0.0020570098063286,Refit,Chair AZ 2,indoor
+TUFC19,FEAST,Soil,0.0028509537584688,Refit,Chair AZ 2,indoor
+TUFC19,FEAST,Unknown,0.995092036435202,Refit,Chair AZ 2,indoor
+TUFC19,SourceTracker,Gut,0.0,Refit,Chair AZ 2,indoor
+TUFC19,SourceTracker,Oral,0.0,Refit,Chair AZ 2,indoor
+TUFC19,SourceTracker,Skin,0.0029,Refit,Chair AZ 2,indoor
+TUFC19,SourceTracker,Soil,0.9941,Refit,Chair AZ 2,indoor
+TUFC19,SourceTracker,Unknown,0.003,Refit,Chair AZ 2,indoor
+UBR25,FEAST,Gut,1.37865437143072e-05,Refit,Handle 6,indoor
+UBR25,FEAST,Oral,0.0068950628049999,Refit,Handle 6,indoor
+UBR25,FEAST,Skin,0.144316788470715,Refit,Handle 6,indoor
+UBR25,FEAST,Soil,0.0109085971529727,Refit,Handle 6,indoor
+UBR25,FEAST,Unknown,0.837865765027598,Refit,Handle 6,indoor
+UBR25,SourceTracker,Gut,0.0022,Refit,Handle 6,indoor
+UBR25,SourceTracker,Oral,0.0021,Refit,Handle 6,indoor
+UBR25,SourceTracker,Skin,0.7428,Refit,Handle 6,indoor
+UBR25,SourceTracker,Soil,0.0029,Refit,Handle 6,indoor
+UBR25,SourceTracker,Unknown,0.25,Refit,Handle 6,indoor
+UII29,FEAST,Gut,0.0061039932562431,Refit,Incubator 1,indoor
+UII29,FEAST,Oral,0.0088541311079024,Refit,Incubator 1,indoor
+UII29,FEAST,Skin,0.539209730936834,Refit,Incubator 1,indoor
+UII29,FEAST,Soil,0.0109393642010944,Refit,Incubator 1,indoor
+UII29,FEAST,Unknown,0.434892780497926,Refit,Incubator 1,indoor
+UII29,SourceTracker,Gut,0.0036,Refit,Incubator 1,indoor
+UII29,SourceTracker,Oral,0.0014,Refit,Incubator 1,indoor
+UII29,SourceTracker,Skin,0.8964,Refit,Incubator 1,indoor
+UII29,SourceTracker,Soil,0.0027,Refit,Incubator 1,indoor
+UII29,SourceTracker,Unknown,0.0959,Refit,Incubator 1,indoor
+MSO9,SourceID-NMF,Gut,0.0,Refit,Counter 3,indoor
+MPK2,SourceID-NMF,Gut,0.0,Refit,Keyboard 2,indoor
+UBD22,SourceID-NMF,Gut,0.0001455517238117,Refit,Counter 2,indoor
+TUFC19,SourceID-NMF,Gut,5.812655934817859e-13,Refit,Chair AZ 2,indoor
+UBR25,SourceID-NMF,Gut,1.674726883043813e-05,Refit,Handle 6,indoor
+UII29,SourceID-NMF,Gut,4.853154934500108e-05,Refit,Incubator 1,indoor
+MSO9,SourceID-NMF,Oral,0.0,Refit,Counter 3,indoor
+MPK2,SourceID-NMF,Oral,0.0,Refit,Keyboard 2,indoor
+UBD22,SourceID-NMF,Oral,0.0,Refit,Counter 2,indoor
+TUFC19,SourceID-NMF,Oral,1.882052132095976e-13,Refit,Chair AZ 2,indoor
+UBR25,SourceID-NMF,Oral,8.150261826413187e-05,Refit,Handle 6,indoor
+UII29,SourceID-NMF,Oral,0.0011741223840025,Refit,Incubator 1,indoor
+MSO9,SourceID-NMF,Skin,0.1040645302390826,Refit,Counter 3,indoor
+MPK2,SourceID-NMF,Skin,0.1847732691522944,Refit,Keyboard 2,indoor
+UBD22,SourceID-NMF,Skin,0.0349833638439581,Refit,Counter 2,indoor
+TUFC19,SourceID-NMF,Skin,1.6577817687898474e-13,Refit,Chair AZ 2,indoor
+UBR25,SourceID-NMF,Skin,0.0513278486567574,Refit,Handle 6,indoor
+UII29,SourceID-NMF,Skin,0.0326876897311287,Refit,Incubator 1,indoor
+MSO9,SourceID-NMF,Soil,0.0,Refit,Counter 3,indoor
+MPK2,SourceID-NMF,Soil,0.0,Refit,Keyboard 2,indoor
+UBD22,SourceID-NMF,Soil,0.0003269429373971,Refit,Counter 2,indoor
+TUFC19,SourceID-NMF,Soil,1.0638221659234408e-11,Refit,Chair AZ 2,indoor
+UBR25,SourceID-NMF,Soil,0.0005208874664487,Refit,Handle 6,indoor
+UII29,SourceID-NMF,Soil,0.0014608108163475,Refit,Incubator 1,indoor
+MSO9,SourceID-NMF,Unknown,0.8959354697609173,Refit,Counter 3,indoor
+MPK2,SourceID-NMF,Unknown,0.8152267308477056,Refit,Keyboard 2,indoor
+UBD22,SourceID-NMF,Unknown,0.9645441414948328,Refit,Counter 2,indoor
+TUFC19,SourceID-NMF,Unknown,0.9999999999892438,Refit,Chair AZ 2,indoor
+UBR25,SourceID-NMF,Unknown,0.9480530139896992,Refit,Handle 6,indoor
+UII29,SourceID-NMF,Unknown,0.9646288455191762,Refit,Incubator 1,indoor
+MSO9,SourceTracker,Oral,0.0377604166666666,Published figure,Counter 3,indoor
+MSO9,SourceTracker,Skin,0.3675130208333333,Published figure,Counter 3,indoor
+MSO9,SourceTracker,Soil,0.0,Published figure,Counter 3,indoor
+MSO9,SourceTracker,Gut,0.0009765625,Published figure,Counter 3,indoor
+MSO9,SourceTracker,Unknown,0.59375,Published figure,Counter 3,indoor
+MPK2,SourceTracker,Oral,0.0,Published figure,Keyboard 2,indoor
+MPK2,SourceTracker,Skin,0.294189453125,Published figure,Keyboard 2,indoor
+MPK2,SourceTracker,Soil,0.0,Published figure,Keyboard 2,indoor
+MPK2,SourceTracker,Gut,0.0048014322916666,Published figure,Keyboard 2,indoor
+MPK2,SourceTracker,Unknown,0.7010091145833334,Published figure,Keyboard 2,indoor
+UBD22,SourceTracker,Oral,0.0,Published figure,Counter 2,indoor
+UBD22,SourceTracker,Skin,0.02001953125,Published figure,Counter 2,indoor
+UBD22,SourceTracker,Soil,0.0,Published figure,Counter 2,indoor
+UBD22,SourceTracker,Gut,0.0,Published figure,Counter 2,indoor
+UBD22,SourceTracker,Unknown,0.97998046875,Published figure,Counter 2,indoor
+TUFC19,SourceTracker,Oral,0.0,Published figure,Chair AZ 2,indoor
+TUFC19,SourceTracker,Skin,0.0,Published figure,Chair AZ 2,indoor
+TUFC19,SourceTracker,Soil,1.0,Published figure,Chair AZ 2,indoor
+TUFC19,SourceTracker,Gut,0.0,Published figure,Chair AZ 2,indoor
+TUFC19,SourceTracker,Unknown,0.0,Published figure,Chair AZ 2,indoor
+UBR25,SourceTracker,Oral,0.0,Published figure,Handle 6,indoor
+UBR25,SourceTracker,Skin,0.9798177083333334,Published figure,Handle 6,indoor
+UBR25,SourceTracker,Soil,0.0,Published figure,Handle 6,indoor
+UBR25,SourceTracker,Gut,0.0,Published figure,Handle 6,indoor
+UBR25,SourceTracker,Unknown,0.0201822916666666,Published figure,Handle 6,indoor
+UII29,SourceTracker,Oral,0.0,Published figure,Incubator 1,indoor
+UII29,SourceTracker,Skin,0.9825032552083334,Published figure,Incubator 1,indoor
+UII29,SourceTracker,Soil,0.0,Published figure,Incubator 1,indoor
+UII29,SourceTracker,Gut,0.0,Published figure,Incubator 1,indoor
+UII29,SourceTracker,Unknown,0.0174967447916666,Published figure,Incubator 1,indoor
+MSO9,FEAST,Oral,0.0957845052083333,Published figure,Counter 3,indoor
+MSO9,FEAST,Skin,0.5107421875,Published figure,Counter 3,indoor
+MSO9,FEAST,Soil,0.0260416666666666,Published figure,Counter 3,indoor
+MSO9,FEAST,Gut,0.0033365885416666,Published figure,Counter 3,indoor
+MSO9,FEAST,Unknown,0.3640950520833333,Published figure,Counter 3,indoor
+MPK2,FEAST,Oral,0.0,Published figure,Keyboard 2,indoor
+MPK2,FEAST,Skin,0.4188639322916667,Published figure,Keyboard 2,indoor
+MPK2,FEAST,Soil,0.042724609375,Published figure,Keyboard 2,indoor
+MPK2,FEAST,Gut,0.0048828125,Published figure,Keyboard 2,indoor
+MPK2,FEAST,Unknown,0.5335286458333334,Published figure,Keyboard 2,indoor
+UBD22,FEAST,Oral,0.0,Published figure,Counter 2,indoor
+UBD22,FEAST,Skin,0.1075846354166666,Published figure,Counter 2,indoor
+UBD22,FEAST,Soil,0.0099283854166666,Published figure,Counter 2,indoor
+UBD22,FEAST,Gut,0.0017903645833333,Published figure,Counter 2,indoor
+UBD22,FEAST,Unknown,0.8806966145833334,Published figure,Counter 2,indoor
+TUFC19,FEAST,Oral,0.0,Published figure,Chair AZ 2,indoor
+TUFC19,FEAST,Skin,0.0026041666666666,Published figure,Chair AZ 2,indoor
+TUFC19,FEAST,Soil,0.011474609375,Published figure,Chair AZ 2,indoor
+TUFC19,FEAST,Gut,0.0043131510416666,Published figure,Chair AZ 2,indoor
+TUFC19,FEAST,Unknown,0.9816080729166666,Published figure,Chair AZ 2,indoor
+UBR25,FEAST,Oral,0.0,Published figure,Handle 6,indoor
+UBR25,FEAST,Skin,0.0918782552083333,Published figure,Handle 6,indoor
+UBR25,FEAST,Soil,0.0,Published figure,Handle 6,indoor
+UBR25,FEAST,Gut,0.0030924479166666,Published figure,Handle 6,indoor
+UBR25,FEAST,Unknown,0.905029296875,Published figure,Handle 6,indoor
+UII29,FEAST,Oral,0.0,Published figure,Incubator 1,indoor
+UII29,FEAST,Skin,0.0582682291666666,Published figure,Incubator 1,indoor
+UII29,FEAST,Soil,0.0,Published figure,Incubator 1,indoor
+UII29,FEAST,Gut,0.00146484375,Published figure,Incubator 1,indoor
+UII29,FEAST,Unknown,0.9402669270833334,Published figure,Incubator 1,indoor
+MSO9,SourceID-NMF,Oral,0.0,Published figure,Counter 3,indoor
+MSO9,SourceID-NMF,Skin,0.1005045572916666,Published figure,Counter 3,indoor
+MSO9,SourceID-NMF,Soil,0.0,Published figure,Counter 3,indoor
+MSO9,SourceID-NMF,Gut,0.0009765625,Published figure,Counter 3,indoor
+MSO9,SourceID-NMF,Unknown,0.8985188802083334,Published figure,Counter 3,indoor
+MPK2,SourceID-NMF,Oral,0.0,Published figure,Keyboard 2,indoor
+MPK2,SourceID-NMF,Skin,0.178955078125,Published figure,Keyboard 2,indoor
+MPK2,SourceID-NMF,Soil,0.0,Published figure,Keyboard 2,indoor
+MPK2,SourceID-NMF,Gut,0.003662109375,Published figure,Keyboard 2,indoor
+MPK2,SourceID-NMF,Unknown,0.8173828125,Published figure,Keyboard 2,indoor
+UBD22,SourceID-NMF,Oral,0.0,Published figure,Counter 2,indoor
+UBD22,SourceID-NMF,Skin,0.0337727864583333,Published figure,Counter 2,indoor
+UBD22,SourceID-NMF,Soil,0.0,Published figure,Counter 2,indoor
+UBD22,SourceID-NMF,Gut,0.0013020833333333,Published figure,Counter 2,indoor
+UBD22,SourceID-NMF,Unknown,0.9649251302083334,Published figure,Counter 2,indoor
+TUFC19,SourceID-NMF,Oral,0.0,Published figure,Chair AZ 2,indoor
+TUFC19,SourceID-NMF,Skin,0.0,Published figure,Chair AZ 2,indoor
+TUFC19,SourceID-NMF,Soil,0.0,Published figure,Chair AZ 2,indoor
+TUFC19,SourceID-NMF,Gut,0.0,Published figure,Chair AZ 2,indoor
+TUFC19,SourceID-NMF,Unknown,1.0,Published figure,Chair AZ 2,indoor
+UBR25,SourceID-NMF,Oral,0.0,Published figure,Handle 6,indoor
+UBR25,SourceID-NMF,Skin,0.0491536458333333,Published figure,Handle 6,indoor
+UBR25,SourceID-NMF,Soil,0.0,Published figure,Handle 6,indoor
+UBR25,SourceID-NMF,Gut,0.002685546875,Published figure,Handle 6,indoor
+UBR25,SourceID-NMF,Unknown,0.9481608072916666,Published figure,Handle 6,indoor
+UII29,SourceID-NMF,Oral,0.0,Published figure,Incubator 1,indoor
+UII29,SourceID-NMF,Skin,0.031005859375,Published figure,Incubator 1,indoor
+UII29,SourceID-NMF,Soil,0.0,Published figure,Incubator 1,indoor
+UII29,SourceID-NMF,Gut,0.002685546875,Published figure,Incubator 1,indoor
+UII29,SourceID-NMF,Unknown,0.96630859375,Published figure,Incubator 1,indoor
+MSO9,OmitSource,Gut,0.0,Refit,Counter 3,indoor
+MSO9,OmitSource,Oral,0.0168703565427118,Refit,Counter 3,indoor
+MSO9,OmitSource,Skin,0.3432635327519715,Refit,Counter 3,indoor
+MSO9,OmitSource,Soil,0.0008997550776924,Refit,Counter 3,indoor
+MSO9,OmitSource,Unknown,0.6389663556276242,Refit,Counter 3,indoor
+MPK2,OmitSource,Gut,0.0003010337192195,Refit,Keyboard 2,indoor
+MPK2,OmitSource,Oral,0.0028396939007879,Refit,Keyboard 2,indoor
+MPK2,OmitSource,Skin,0.3206338311508659,Refit,Keyboard 2,indoor
+MPK2,OmitSource,Soil,0.0018210366429151,Refit,Keyboard 2,indoor
+MPK2,OmitSource,Unknown,0.6744044045862111,Refit,Keyboard 2,indoor
+UBD22,OmitSource,Gut,0.0,Refit,Counter 2,indoor
+UBD22,OmitSource,Oral,0.0,Refit,Counter 2,indoor
+UBD22,OmitSource,Skin,0.0471596513973513,Refit,Counter 2,indoor
+UBD22,OmitSource,Soil,0.0,Refit,Counter 2,indoor
+UBD22,OmitSource,Unknown,0.9528403486026488,Refit,Counter 2,indoor
+TUFC19,OmitSource,Gut,0.0,Refit,Chair AZ 2,indoor
+TUFC19,OmitSource,Oral,0.0,Refit,Chair AZ 2,indoor
+TUFC19,OmitSource,Skin,0.0,Refit,Chair AZ 2,indoor
+TUFC19,OmitSource,Soil,0.0,Refit,Chair AZ 2,indoor
+TUFC19,OmitSource,Unknown,1.0,Refit,Chair AZ 2,indoor
+UBR25,OmitSource,Gut,0.0,Refit,Handle 6,indoor
+UBR25,OmitSource,Oral,0.0,Refit,Handle 6,indoor
+UBR25,OmitSource,Skin,0.0580746606824026,Refit,Handle 6,indoor
+UBR25,OmitSource,Soil,0.0005403710939381,Refit,Handle 6,indoor
+UBR25,OmitSource,Unknown,0.9413849682236592,Refit,Handle 6,indoor
+UII29,OmitSource,Gut,0.0,Refit,Incubator 1,indoor
+UII29,OmitSource,Oral,0.0,Refit,Incubator 1,indoor
+UII29,OmitSource,Skin,0.0450486395850582,Refit,Incubator 1,indoor
+UII29,OmitSource,Soil,0.0,Refit,Incubator 1,indoor
+UII29,OmitSource,Unknown,0.9549513604149418,Refit,Incubator 1,indoor
