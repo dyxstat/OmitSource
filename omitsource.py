@@ -1,14 +1,8 @@
 """Specimen-level OmitSource. Rows are specimens, columns are aligned taxa."""
-from pathlib import Path
-import sys
-
 import numpy as np
 
-BASE = Path(__file__).resolve().parent
-CORE = BASE / 'estimator'
-sys.path.insert(0, str(CORE))
-from panel_omission import decomposition, proportions
-from omission_matrix import unmix
+from estimator.omission_matrix import unmix
+from estimator.panel_omission import decomposition, proportions
 
 
 def assignments(profiles, q, depth, penalty, labels, nsource):

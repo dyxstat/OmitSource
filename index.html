@@ -1,8 +1,22 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="OmitSource estimates microbial source proportions with incomplete reference panels. Software, examples and figure reproduction."><title>OmitSource | Microbial source tracking</title><link rel="stylesheet" href="site/style.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><nav aria-label="Primary"><div class="nav-inner"><a class="brand" href="index.html">OmitSource</a><div class="links"><a href="#installation">Install</a><a href="#run-the-example">Example</a><a href="reproduction/index.html">Reproduction</a><a href="README.md" id="repo-link">README</a></div></div></nav><main id="main"><header class="hero"><div><h1>OmitSource</h1><p>OmitSource estimates how much of a microbial community came from each sampled source and how much came from sources missing from the reference panel. When two habitats share taxa, reads from an unsampled habitat can be assigned to one that was sampled. OmitSource learns where those reads tend to go by tracing reference specimens whose origin is already known.</p>
-<a class="button" href="#installation">Install OmitSource</a></div><figure><a href="assets/overview.png" aria-label="Enlarge the OmitSource workflow"><p><img src="assets/overview.png" alt="OmitSource workflow. The full panel assigns sink reads to known sources and unknown. Withholding each source reveals the assignments the panel makes in its absence. OmitSource uses those assignments to estimate the sink composition."></p>
-</a></figure></header><article><h2 id="how-it-works">How it works</h2>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Estimate microbial source proportions with incomplete reference panels. Installation, example data and usage instructions for OmitSource.">
+  <title>OmitSource | Microbial source tracking</title><link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav aria-label="Primary"><div class="nav-inner">
+    <a class="brand" href="index.html">OmitSource</a>
+    <div class="links"><a href="#installation">Install</a><a href="#run-the-example">Example</a><a href="#use-your-own-counts">Usage</a><a href="https://github.com/dyxstat/OmitSource">GitHub</a></div>
+  </div></nav>
+  <main id="main">
+    <header class="hero"><div><h1>OmitSource</h1><p>OmitSource estimates how much of a microbial community came from each sampled source and how much came from sources missing from the reference panel. When two habitats share taxa, reads from an unsampled habitat can be assigned to one that was sampled. OmitSource learns where those reads tend to go by tracing reference specimens whose origin is already known.</p>
+<a class="button" href="#installation">Install OmitSource</a></div>
+    <figure><a href="assets/overview.png" aria-label="Enlarge the OmitSource workflow"><p><img src="assets/overview.png" alt="OmitSource workflow. The full panel assigns sink reads to known sources and unknown. Withholding each source reveals the assignments the panel makes in its absence. OmitSource uses those assignments to estimate the sink composition."></p>
+</a></figure></header>
+    <article><h2 id="how-it-works">How it works</h2>
 <ol>
 <li><strong>Trace the sink.</strong> OmitSource fits the sink counts to individual reference specimens, then sums their assignments by source. Reads can also be assigned to unknown.</li>
 <li><strong>Withhold each source.</strong> OmitSource removes all specimens of one source and traces each of them against the remaining panel. It averages these assignments within each source, then gives each source equal weight in the overall omission response.</li>
@@ -49,6 +63,7 @@ python -m pip install -r requirements.txt
 </tr>
 </tbody></table>
 <p>The command also reports the penalty selected from the references, which is 1 for this example. A typical run took about one second after the first import. The last decimals can vary across numerical libraries. <a href="examples/expected.tsv">Expected TSV output</a></p>
+<p>For a real-data example, run <code>python check_examples.py</code> on the included indoor counter swab and its 180 reference specimens. At the recorded penalty of 10, the estimated fractions include 34.326% skin and 63.897% unknown. <a href="https://github.com/danknights/sourcetracker/tree/b912180ff6505c0a7acd2f0c7ac88a05aa7d82ab/data">Original SourceTracker data</a> · <a href="examples/counter3_features.csv">Feature identities</a></p>
 <h2 id="use-your-own-counts">Use your own counts</h2>
 <p>Prepare two tab-separated files. Use one row per specimen or sink and raw integer counts in the feature columns. Every sample needs positive total depth.</p>
 <table>
@@ -74,6 +89,7 @@ python -m pip install -r requirements.txt
 <pre><code class="language-sh">python run_omitsource.py references.tsv sinks.tsv &gt; estimates.tsv
 </code></pre>
 <p>The output has one row per sink and source. Fractions are on a 0–1 scale. By default, OmitSource chooses among penalties of 1, 10, 100 and 1,000 using mixtures constructed from the reference specimens alone. Use <code>--penalty VALUE</code> to reproduce a fit with a recorded fixed setting. If withholding the references produces no measurable unknown assignment, the model cannot distinguish the missing fraction and reports an error.</p>
+<p>The Lake Lanier sensitivity table reports unknown-source and whole-mixture error for the four manuscript grid values, broken down by reference panel and bottle group. <a href="data/lake_penalty_sweep.csv">Sensitivity table (CSV)</a> · <a href="https://doi.org/10.1021/acs.est.5c03603">Original Lake Lanier study</a></p>
 <h3>Python interface</h3>
 <p>The Python function takes <strong>specimens in rows and features in columns</strong>. The reference count matrix in the mathematical notation of the paper is its transpose. All arrays must already use the same feature order.</p>
 <pre><code class="language-python">from estimate import estimate
@@ -82,10 +98,10 @@ fit = estimate(reference_counts, source_labels, specimen_ids, sink_counts)
 fractions = dict(zip(fit[&quot;labels&quot;], fit[&quot;corrected&quot;]))
 </code></pre>
 <p>The output includes the full-panel assignments (<code>initial</code>), the aggregated omission response (<code>omission_response</code>) and the selected <code>penalty</code>. All three fraction vectors follow the order of first appearance of the known sources, followed by <code>Unknown</code>.</p>
-<h2 id="reproduce-the-paper">Reproduce the paper</h2>
-<p><strong>Indoor surface swab.</strong> Run <code>python check_examples.py</code> to reproduce the Counter 3 estimate in Figure 6 at its recorded penalty of 10. This check reads the supplied counts for the swab and its 180 reference specimens. It compares the full-panel assignments, omission response and final fractions with the archived values. The estimated composition includes 34.326% skin and 63.897% unknown. These are fitted fractions for a field sample. A repeat run took about one second on the test machine. <a href="https://github.com/danknights/sourcetracker/tree/b912180ff6505c0a7acd2f0c7ac88a05aa7d82ab/data">SourceTracker data release</a> · <a href="examples/counter3_features.csv">Feature identities</a></p>
-<p><strong>Figures and tables.</strong> The reproduction guide gives the commands and source data for all six main figures, five supplementary figures and eight supplementary tables. It also identifies the settings used for the reported habitat and lake comparisons. <a href="reproduction/index.html">Reproduction guide</a></p>
 <h2 id="citation-and-contact">Citation and contact</h2>
 <p>Hanshu Rao and Yuxuan Du. <em>Learning from withheld sources to trace microbial origins with incomplete reference panels</em>. Department of Electrical Engineering, The University of Texas at San Antonio. Correspondence to Yuxuan Du at <a href="mailto:yuxuan.du@utsa.edu">yuxuan.du@utsa.edu</a>. <a href="CITATION.cff">Software citation</a></p>
-<p>The OmitSource software is licensed under the MIT License. The original studies are credited in the reproduction guide for the data they contributed. <a href="LICENSE">MIT License</a></p>
-</article></main><script src="site/repo-link.js"></script></body></html>
+<p>The OmitSource software is licensed under the MIT License. <a href="LICENSE">MIT License</a></p>
+</article>
+  </main>
+</body>
+</html>

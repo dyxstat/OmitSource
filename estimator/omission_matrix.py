@@ -2,9 +2,6 @@
 import numpy as np
 from scipy.optimize import minimize_scalar
 
-NAME = "Reference-omission matrix"
-SCALAR = "Omission recovery alone"
-
 
 def simplex_projection(values, total):
     if total == 0:
@@ -38,13 +35,3 @@ def unmix(raw, missing):
         raise RuntimeError(fit.message)
     unknown = min([0.,fit.x,1.],key=loss)
     return np.r_[named_for(unknown),unknown]
-
-
-def scalar_control(raw, missing):
-    if missing[-1] <= 8*np.finfo(float).eps:
-        raise ValueError("The unknown fraction is unidentified in the omission controls.")
-    unknown = min(raw[-1] / missing[-1],1.)
-    named = np.asarray(raw[:-1])
-    if named.sum()==0.:
-        return np.asarray(raw).copy()
-    return np.r_[named*((1.-unknown)/named.sum()),unknown]

@@ -1,36 +1,13 @@
 """Fixed-reference Poisson factorization with a nonnegative residual count matrix."""
 import numpy as np
 from scipy.optimize import minimize
-from direct_fit import counts
 
-NAME = 'Poisson residual factorization'
-FRACTION_NAME = 'Taxon-fraction residual factorization'
-# Candidate lambda values for reference-based selection in OmitSource.
-PENALTY_GRID = (1, 10, 100, 1000)
-
-
-def fit(references, target, penalty, *, per_taxon=False, return_allocation=False):
-    """Return named and unknown fractions, optionally with assigned reads by taxon.
-
-    References are source-by-taxon counts. The solver uses target-depth units
-    internally. Setting per_taxon charges for residual intensity divided by
-    the observed count of the taxon.
-    """
-    r, y = counts(references, target)
-    if not np.isfinite(penalty) or penalty <= 0:
-        raise ValueError('The residual penalty must be positive.')
-    n = y.sum()
-    q = y / n
-    p = r / r.sum(axis=1, keepdims=True)
-    return _fit_profiles(p, q, y, n, penalty, per_taxon, return_allocation)
-
-
-def _fit_profiles(p, q, counts_at_depth, n, penalty, per_taxon, return_allocation=False):
+def fit_profiles(p, q, depth, penalty):
     """Fit normalized profiles at depth n, including deterministic reference controls."""
     active = q > 0
     obs = q[active]
     profiles = p[:, active]
-    residual_cost = 1. + penalty / counts_at_depth[active] if per_taxon else np.full_like(obs, 1. + penalty)
+    residual_cost = 1. + penalty / (depth * obs)
     floor = obs / residual_cost
 
     def objective(a):
@@ -61,9 +38,4 @@ def _fit_profiles(p, q, counts_at_depth, n, penalty, per_taxon, return_allocatio
     named_total = fitted_sources.sum(axis=0)
     residual = np.maximum(0., floor - named_total)
     allocation = np.vstack([fitted_sources, residual]) * (obs / (named_total + residual))
-    weights = allocation.sum(axis=1)
-    if return_allocation:
-        reads = np.zeros((len(p) + 1, len(q)))
-        reads[:, active] = allocation * n
-        return weights, reads
-    return weights
+    return allocation.sum(axis=1)

@@ -39,6 +39,8 @@ python run_omitsource.py examples/references.tsv examples/sinks.tsv
 
 The command also reports the penalty selected from the references, which is 1 for this example. A typical run took about one second after the first import. The last decimals can vary across numerical libraries. [Expected TSV output](examples/expected.tsv)
 
+For a real-data example, run `python check_examples.py` on the included indoor counter swab and its 180 reference specimens. At the recorded penalty of 10, the estimated fractions include 34.326% skin and 63.897% unknown. [Original SourceTracker data](https://github.com/danknights/sourcetracker/tree/b912180ff6505c0a7acd2f0c7ac88a05aa7d82ab/data) · [Feature identities](examples/counter3_features.csv)
+
 ## Use your own counts
 
 Prepare two tab-separated files. Use one row per specimen or sink and raw integer counts in the feature columns. Every sample needs positive total depth.
@@ -56,6 +58,8 @@ python run_omitsource.py references.tsv sinks.tsv > estimates.tsv
 
 The output has one row per sink and source. Fractions are on a 0–1 scale. By default, OmitSource chooses among penalties of 1, 10, 100 and 1,000 using mixtures constructed from the reference specimens alone. Use `--penalty VALUE` to reproduce a fit with a recorded fixed setting. If withholding the references produces no measurable unknown assignment, the model cannot distinguish the missing fraction and reports an error.
 
+The Lake Lanier sensitivity table reports unknown-source and whole-mixture error for the four manuscript grid values, broken down by reference panel and bottle group. [Sensitivity table (CSV)](data/lake_penalty_sweep.csv) · [Original Lake Lanier study](https://doi.org/10.1021/acs.est.5c03603)
+
 ### Python interface
 
 The Python function takes **specimens in rows and features in columns**. The reference count matrix in the mathematical notation of the paper is its transpose. All arrays must already use the same feature order.
@@ -69,14 +73,8 @@ fractions = dict(zip(fit["labels"], fit["corrected"]))
 
 The output includes the full-panel assignments (`initial`), the aggregated omission response (`omission_response`) and the selected `penalty`. All three fraction vectors follow the order of first appearance of the known sources, followed by `Unknown`.
 
-## Reproduce the paper
-
-**Indoor surface swab.** Run `python check_examples.py` to reproduce the Counter 3 estimate in Figure 6 at its recorded penalty of 10. This check reads the supplied counts for the swab and its 180 reference specimens. It compares the full-panel assignments, omission response and final fractions with the archived values. The estimated composition includes 34.326% skin and 63.897% unknown. These are fitted fractions for a field sample. A repeat run took about one second on the test machine. [SourceTracker data release](https://github.com/danknights/sourcetracker/tree/b912180ff6505c0a7acd2f0c7ac88a05aa7d82ab/data) · [Feature identities](examples/counter3_features.csv)
-
-**Figures and tables.** The reproduction guide gives the commands and source data for all six main figures, five supplementary figures and eight supplementary tables. It also identifies the settings used for the reported habitat and lake comparisons. [Reproduction guide](reproduction/README.md)
-
 ## Citation and contact
 
 Hanshu Rao and Yuxuan Du. *Learning from withheld sources to trace microbial origins with incomplete reference panels*. Department of Electrical Engineering, The University of Texas at San Antonio. Correspondence to Yuxuan Du at yuxuan.du@utsa.edu. [Software citation](CITATION.cff)
 
-The OmitSource software is licensed under the MIT License. The original studies are credited in the reproduction guide for the data they contributed. [MIT License](LICENSE)
+The OmitSource software is licensed under the MIT License. [MIT License](LICENSE)

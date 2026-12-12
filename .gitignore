@@ -2,7 +2,4 @@
 __pycache__/
 *.py[cod]
 .DS_Store
-reproduction/figures/
-reproduction/tables/
-reproduction/simulation_I_figures.pdf
 site/node_modules/

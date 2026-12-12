@@ -4,8 +4,10 @@ import hashlib
 import numpy as np
 
 from omitsource import assignments, omission_response, proportions, unmix
-from panel_omission import decomposition
-from residual_factorization import PENALTY_GRID as GRID
+from estimator.panel_omission import decomposition
+
+# Candidate penalties used for reference-based selection in the manuscript.
+GRID = (1, 10, 100, 1000)
 
 TIE = 1e-10
 
