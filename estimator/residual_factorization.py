@@ -5,8 +5,8 @@ from direct_fit import counts
 
 NAME = 'Poisson residual factorization'
 FRACTION_NAME = 'Taxon-fraction residual factorization'
-PENALTIES = (0.0625, 0.125, 0.25, 0.5, 1., 2., 4.)
-FRACTION_PENALTIES = tuple(2.**i for i in range(-1, 9))
+# Candidate lambda values for reference-based selection in OmitSource.
+PENALTY_GRID = (1, 10, 100, 1000)
 
 
 def fit(references, target, penalty, *, per_taxon=False, return_allocation=False):

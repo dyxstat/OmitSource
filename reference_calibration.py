@@ -5,8 +5,8 @@ import numpy as np
 
 from omitsource import assignments, omission_response, proportions, unmix
 from panel_omission import decomposition
+from residual_factorization import PENALTY_GRID as GRID
 
-GRID = (1, 10, 100, 1000)
 TIE = 1e-10
 
 def round_counts(q,depth):

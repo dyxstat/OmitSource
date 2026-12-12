@@ -3,10 +3,9 @@ from dataclasses import dataclass
 import numpy as np
 from direct_fit import counts
 from omission_matrix import unmix
-from residual_factorization import FRACTION_PENALTIES, _fit_profiles
+from residual_factorization import PENALTY_GRID as GRID, _fit_profiles
 
 NAME = 'Panel-tuned reference-omission matrix'
-GRID = FRACTION_PENALTIES
 
 
 class UnidentifiedResponse(ValueError):

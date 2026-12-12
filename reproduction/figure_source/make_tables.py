@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from make_figures import D,HERE,s,ref,habitat_report,OS,NM,ST,FE,sweep,get,methods
 out=HERE.parent/'tables';out.mkdir(exist_ok=True)
-pp={OS:'OmitSource',NM:NM,FE:'FEAST',ST:ST,'Previous grid':'Earlier penalty grid'}
+pp={OS:'OmitSource',NM:NM,FE:'FEAST',ST:ST}
 def row(c):
  return ' & '.join(f'{x:.2f}' if isinstance(x,(float,np.floating)) else str(x) for x in c)+r' \\'
 def write(name,heads,rows,group_headers=None):

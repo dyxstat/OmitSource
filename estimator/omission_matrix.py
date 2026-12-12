@@ -2,27 +2,8 @@
 import numpy as np
 from scipy.optimize import minimize_scalar
 
-from direct_fit import counts
-from residual_factorization import _fit_profiles, fit as raw_fit
-
 NAME = "Reference-omission matrix"
 SCALAR = "Omission recovery alone"
-
-
-def missing_column(references, depth):
-    """Expected label fractions when an empirical reference is treated as missing."""
-    refs = np.asarray(references, dtype=float)
-    p = refs / refs.sum(axis=1,keepdims=True)
-    k = len(p)
-    if k == 1:
-        raise ValueError("At least two references are needed to measure confusion between sources.")
-    column = np.zeros(k + 1)
-    for j, q in enumerate(p):
-        keep = np.arange(k) != j
-        estimate = _fit_profiles(p[keep], q, depth*q, depth, 4., True)
-        column[:-1][keep] += estimate[:-1]
-        column[-1] += estimate[-1]
-    return column / k
 
 
 def simplex_projection(values, total):
@@ -67,9 +48,3 @@ def scalar_control(raw, missing):
     if named.sum()==0.:
         return np.asarray(raw).copy()
     return np.r_[named*((1.-unknown)/named.sum()),unknown]
-
-
-def fit(references, target):
-    r,y = counts(references,target)
-    raw = raw_fit(r,y,4.,per_taxon=True)
-    return unmix(raw,missing_column(r,y.sum()))

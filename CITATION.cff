@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the version of OmitSource used in your analysis."
 title: "OmitSource"
 type: software
-version: "0.1.0"
+version: "0.1.1"
 authors:
   - family-names: Rao
     given-names: Hanshu
